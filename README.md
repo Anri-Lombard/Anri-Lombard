@@ -5,8 +5,17 @@
   </picture>
 </p>
 
-Building things that hold up under real load, mostly around language models, inference, and software I wish existed.
+**Local-first ML systems and small, sharp AI tools.**
 
-Published [MzansiLM](https://github.com/Anri-Lombard/sallm) (LREC 2026) and [Mamba-SAFE](https://github.com/Anri-Lombard/Mamba-SAFE) (NeurIPS 2024 workshop).
+I build open language models, tokenizer and inference diagnostics, and compact software that holds up under real load.
 
-[Website](https://anri-lombard.vercel.app) · [LinkedIn](https://www.linkedin.com/in/anri-m-lombard/) · [X](https://x.com/lombard_anri) · [Email](mailto:anri.m.lombard@gmail.com)
+| Project | What it does | Surface |
+|---|---|---|
+| [tokentax](https://github.com/Anri-Lombard/tokentax) | Measures token and dollar overhead across 222 languages and 9 LLM tokenizers, including Claude Opus 5.5's 45% English jump over Haiku 4.5. | [Playground](https://anri-lombard.github.io/tokentax) · CLI |
+| [sleeptrain](https://github.com/Anri-Lombard/sleeptrain) | Watches overnight training runs and SLURM sweeps, catches NaNs, OOMs, and hangs, and resumes from the last clean checkpoint. | Claude Code plugin |
+| [AntigravityLimits](https://github.com/Anri-Lombard/AntigravityLimits) | 1.0 MB native macOS menu bar app for Antigravity quotas, weekly run-out forecasts, and local SQLite token costs. | macOS · Swift |
+| [sallm](https://github.com/Anri-Lombard/sallm) | Open corpus, MzansiLM-125M pretrained model, and five-architecture training framework for South Africa's 11 official languages. | [LREC 2026](https://aclanthology.org/2026.lrec-1.109/) · PyTorch |
+| [Mamba-SAFE](https://github.com/Anri-Lombard/Mamba-SAFE) | Molecular generation comparing Mamba-2, transformer, and hybrid decoders on SAFE fragment strings. | [NeurIPS 2024 workshop](https://openreview.net/forum?id=1ib5oyTQIb) · PyTorch |
+| [slow-horizon](https://github.com/Anri-Lombard/slow-horizon) | Native macOS app that turns a second display into an offline, real-time sea and sky with zero external dependencies. | macOS · Swift |
+
+[Website](https://anri-lombard.vercel.app) · [Hugging Face](https://huggingface.co/anrilombard) · [LinkedIn](https://www.linkedin.com/in/anri-m-lombard/) · [X](https://x.com/lombard_anri) · [Email](mailto:anri.m.lombard@gmail.com)
