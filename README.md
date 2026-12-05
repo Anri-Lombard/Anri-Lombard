@@ -12,6 +12,7 @@ I build open language models, tokenizer and inference diagnostics, and compact s
 | Project | What it does | Surface |
 |---|---|---|
 | [tokentax](https://github.com/Anri-Lombard/tokentax) | Measures token and dollar overhead across 222 languages and 9 LLM tokenizers, including Claude Opus 5.5's 45% English jump over Haiku 4.5. | [Playground](https://anri-lombard.github.io/tokentax) · CLI |
+| [Xift](https://github.com/Anri-Lombard/Xift) | Local-first Chrome extension that hides slop on X with pure-JS Potion-8M int8 embeddings, sparse n-grams, and Day-0 taste rules (`7.7 MB`, zero cloud). | [Live demo](https://anri-lombard.github.io/Xift/) · Chrome |
 | [sleeptrain](https://github.com/Anri-Lombard/sleeptrain) | Watches overnight training runs and SLURM sweeps, catches NaNs, OOMs, and hangs, and resumes from the last clean checkpoint. | Claude Code plugin |
 | [AntigravityLimits](https://github.com/Anri-Lombard/AntigravityLimits) | 1.0 MB native macOS menu bar app for Antigravity quotas, weekly run-out forecasts, and local SQLite token costs. | macOS · Swift |
 | [sallm](https://github.com/Anri-Lombard/sallm) | Open corpus, MzansiLM-125M pretrained model, and five-architecture training framework for South Africa's 11 official languages. | [LREC 2026](https://aclanthology.org/2026.lrec-1.109/) · PyTorch |
